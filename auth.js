@@ -26,11 +26,12 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
             const dbFactory = DbFactory(process.env.DB_TYPE);
 
             try {
-                const exists = await dbFactory.getUserAvatarAndPubsPerDay(profile.email);
+                const exists = await dbFactory.getUserAvatarUsernameAndPubsPerDay(profile.email);
                 if(exists) return true;
                 await dbFactory.createUser(profile.name, profile.picture, profile.email);
                 return true;
             } catch (error) {
+                console.log("ERROR REAL : ", error);
                 return false;
             }
         },
