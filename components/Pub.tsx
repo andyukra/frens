@@ -25,15 +25,15 @@ import SocialActions from "@/components/SocialActions";
 //TYPES IMPORT
 import type { Publication } from "@/lib/types/publication";
 //GLOBAL VARS
-const mirageFont = localFont({
+const LTSaedaFont = localFont({
   src: [
     {
-      path: "../app/fonts/MirageBlack.woff2",
-      weight: "600",
-      style: "bold",
+      path: "../app/fonts/LTSaeada-Black.woff2",
+      weight: "800",
+      style: "black",
     },
     {
-      path: "../app/fonts/MirageRegular.woff2",
+      path: "../app/fonts/LTSaeada-Regular.woff2",
       weight: "300",
       style: "normal",
     },
@@ -169,7 +169,7 @@ export default function Pub({ info }: Props) {
           <h2
             //@ts-ignore
             style={{ cornerShape: "squircle", borderRadius: "0.5rem" }}
-            className={`${mirageFont.className} font-bold ${info.vip ? "text-white" : "text-[var(--primaryTextLight)]"} text-xl`}
+            className={`${LTSaedaFont.className} font-black ${info.vip ? "text-white" : "text-[var(--primaryTextLight)]"} text-xl`}
           >
             {info.title}
           </h2>

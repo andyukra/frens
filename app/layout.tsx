@@ -9,15 +9,15 @@ import { ToastContainer, Bounce } from "react-toastify";
 import TanstackProvider from "./TanstackProvider";
 import CommentsSlider from "@/components/CommentsSlider";
 
-const mirageFont = localFont({
+const LTSaedaFont = localFont({
   src: [
     {
-      path: "./fonts/MirageBold.woff2",
+      path: "./fonts/LTSaeada-Black.woff2",
       weight: "600",
-      style: "bold",
+      style: "black",
     },
     {
-      path: "./fonts/MirageRegular.woff2",
+      path: "./fonts/LTSaeada-Regular.woff2",
       weight: "300",
       style: "normal",
     },
@@ -32,7 +32,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body style={mirageFont.style}>
+      <body style={LTSaedaFont.style}>
         <OneSignalInit />
         <Provider>
           <TanstackProvider>

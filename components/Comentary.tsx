@@ -29,7 +29,7 @@ function filterMsg(msg: string, setData: (url: string, alt: string) => void) {
     );
   } else {
     return (
-      <p className="p-3 font-bold rounded-lg text-[var(--secondaryTextLight)] bg-slate-200 break-word">{msg}</p>
+      <p className="p-3 rounded-lg text-[var(--secondaryTextLight)] bg-red-900 break-word">{msg}</p>
     );
   }
 }

@@ -129,7 +129,7 @@ export default function ComentsForm({ pubId, cb }: Props) {
               <>
                 <label htmlFor={pubId} className="">
                   <FaImage
-                    className={`${!!file ? "text-orange-600 animate-bounce" : "text-[var(--secondaryTextLight)]"} cursor-pointer size-5`}
+                    className={`${!!file ? "text-red-600 animate-bounce" : "text-[var(--secondaryTextLight)]"} cursor-pointer size-5`}
                   />
                 </label>
                 <button disabled={!token}>

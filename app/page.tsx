@@ -4,20 +4,20 @@ import { getAvatars } from "@/lib/dbConsults";
 import AvatarsCarrousel from "@/components/AvatarsCarrousel";
 import Snow from '@/components/Snow';
 
-const JollykinsFont = localFont({
+const StardustChristmasFont = localFont({
   src: [
     {
-      path: "./fonts/Jollykins.woff2",
+      path: "./fonts/Stardust-Christmas.woff2",
       weight: "600",
       style: "bold",
     },
   ],
   display: "swap",
 });
-const MirageFont = localFont({
+const LTSaedaFont = localFont({
   src: [
     {
-      path: "./fonts/MirageRegular.woff2",
+      path: "./fonts/LTSaeada-Regular.woff2",
       weight: "300",
       style: "normal",
     },
@@ -35,27 +35,37 @@ export default async function Index() {
           <div
             //@ts-ignore
             style={{ cornerShape: "squircle", borderRadius: "1rem" }}
-            className="text p-10 bg-gradient-to-br from-red-700/85 via-emerald-800/75 to-amber-400/40 rounded-xl text-white backdrop-blur-sm"
+            className="text p-5 bg-gradient-to-br from-red-700/85 via-emerald-800/75 to-amber-400/40 rounded-xl text-white backdrop-blur-sm"
           >
             <h1
-              className="md:text-8xl text-6xl font-bold text-red-400 md:mb-14 mb-10"
-              style={JollykinsFont.style}
-            >
-              F
-              <span style={JollykinsFont.style} className="text-white">
+              className="md:text-[10rem] text-8xl font-bold md:mb-8 mb-5"
+              style={StardustChristmasFont.style}
+            >   
+              <span style={StardustChristmasFont.style} className="text-white">
+                &lt;
+              </span>
+              <span style={StardustChristmasFont.style} className="text-red-500">
+                F
+              </span>
+              <span style={StardustChristmasFont.style} className="text-white">
                 r
               </span>
-              <span style={JollykinsFont.style} className="text-green-500">
+              <span style={StardustChristmasFont.style} className="text-green-500">
                 e
               </span>
-              <span style={JollykinsFont.style} className="text-white">
+              <span style={StardustChristmasFont.style} className="text-white">
                 n
               </span>
-              s
+              <span style={StardustChristmasFont.style} className="text-red-500">
+                s
+              </span>
+              <span style={StardustChristmasFont.style} className="text-white">
+                &gt;
+              </span>
             </h1>
             <p
               //@ts-ignore
-              style={MirageFont.style}
+              style={LTSaedaFont.style}
               className="md:text-2xl text-lg text-white font-[300]"
             >
               Una sencilla página de noticias, chismes, capturas y muchas mas
@@ -67,7 +77,7 @@ export default async function Index() {
               <button
                 //@ts-ignore
                 style={{ cornerShape: "squircle", borderRadius: "0.5rem" }}
-                className="mt-4 px-5 py-3 pointer font-[600] text-white bg-[var(--primary)] hover:bg-[var(--secondary)] transition"
+                className="mt-4 px-5 py-3 pointer font-[600] md:text-lg text-md tracking-widest text-white bg-[var(--primary)] hover:bg-[var(--secondary)] transition"
               >
                 Visitar
               </button>

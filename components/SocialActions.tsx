@@ -97,7 +97,7 @@ export default function SocialActions({
           }`}
         />
         <p
-          className={`font-bold ${isLiked ? "text-[var(--secondary)]" : vip ? 'text-white' : 'text-[var(--primaryTextLight)]'}`}
+          className={`${isLiked ? "text-[var(--secondary)]" : vip ? 'text-white' : 'text-[var(--primaryTextLight)]'}`}
         >
           {likes}
         </p>
@@ -115,7 +115,7 @@ export default function SocialActions({
             mutateAddFav();
           }}
         />
-        <p className={`font-bold ${isFavourited ? "text-[var(--secondary)]" : vip ? 'text-white' : 'text-[var(--primaryTextLight)]'}`}>{favourites}</p>
+        <p className={`${isFavourited ? "text-[var(--secondary)]" : vip ? 'text-white' : 'text-[var(--primaryTextLight)]'}`}>{favourites}</p>
       </div>
       {/*COMMENTS*/}
       <div className="flex gap-3">
@@ -125,7 +125,7 @@ export default function SocialActions({
           size={20}
           className="cursor-pointer hover:animate-pulse"
         />
-        <p className={`font-bold ${vip ? 'text-white' : 'text-[var(--primaryTextLight)]'}`}>{comments.length}</p>
+        <p className={`${vip ? 'text-white' : 'text-[var(--primaryTextLight)]'}`}>{comments.length}</p>
       </div>
     </div>
   );

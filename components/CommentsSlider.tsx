@@ -33,7 +33,7 @@ export default function CommentsSlider() {
           <div 
             //@ts-ignore
             style={{cornerShape: 'squircle', borderTopRightRadius: '3rem', borderTopLeftRadius: '3rem'}}
-            className="fade-in-entry absolute md:w-[50%] w-[100%] md:h-[70%] h-[70%] bottom-0 bg-gradient-to-br from-red-700/85 via-emerald-800/75 to-amber-400/40 rounded-xl text-white backdrop-blur-sm p-4">
+            className="fade-in-entry absolute md:w-[50%] w-[100%] md:h-[70%] h-[70%] bottom-0 bg-gradient-to-br from-red-700 via-emerald-800 to-amber-400 rounded-xl text-white backdrop-blur-sm p-4">
             <button onClick={() => clearData()}>
               <FaTimes
                 color="#fff"

@@ -9,10 +9,10 @@ import { FaUser } from "react-icons/fa6";
 import Searcher from "@/components/Searcher";
 import UserOpts from "@/components/UserOpts";
 
-const JollykinsFont = localFont({
+const StardustChristmasFont = localFont({
   src: [
     {
-      path: "../app/fonts/Jollykins.woff2",
+      path: "../app/fonts/Stardust-Christmas.woff2",
       weight: "600",
       style: "bold",
     },
@@ -44,8 +44,8 @@ export default function Navbar() {
     <nav
       className="h-[64px] z-[100] flex items-center lg:px-20 px-4 justify-between gradient shadow-lg"
     >     
-      <Link href="/home?page=1" className={`${JollykinsFont.className} flex items-center gap-4`}>
-        <h1 className="text-md md:text-xl font-bold text-white">frens</h1>
+      <Link href="/home?page=1" className={`${StardustChristmasFont.className} flex items-center gap-4`}>
+        <h1 className="text-3xl md:text-5xl font-bold text-white">&lt;frens&gt;</h1>
       </Link>
       {pathname === "/home" && <Searcher />}
       {status === 'authenticated' ? (
