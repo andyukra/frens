@@ -11,6 +11,7 @@ import CardHeader from "@/components/CardHeader";
 import BackButton from "@/components/BackButton";
 import BasicSkeleton from '@/components/BasicSkeleton';
 import PubImage from '@/components/PubImage';
+import Snow from '@/components/Snow';
 //TYPES
 import type { Publication } from '@/lib/types/publication';
 //GLOBAL VARS
@@ -45,7 +46,7 @@ async function Publication({ params }) {
   if (!message) return <Empty />;
   return (
     <main className="mx-auto w-full max-w-6xl px-4 pb-8">
-
+      <Snow />
       {/* BACK */}
       <div className="py-4">
         <BackButton />
@@ -59,7 +60,7 @@ async function Publication({ params }) {
           <article 
             //@ts-ignore
             style={{cornerShape: 'squircle', borderRadius: '2rem'}}
-            className={`${message.vip ? vip : normal}`}
+            className={`${message.vip ? vip : normal} bg-gradient-to-br from-red-700/85 via-emerald-800/75 to-amber-400/40 rounded-xl text-white backdrop-blur-sm`}
           >
 
             {/* HEADER */}
@@ -125,7 +126,7 @@ async function Publication({ params }) {
           <article 
             //@ts-ignore
             style={{cornerShape: 'squircle', borderRadius: '1.5rem'}}
-            className="flex max-h-[calc(100dvh-2rem)] min-h-[500px] flex-col shadow-xl overflow-hidden"
+            className="flex max-h-[calc(100dvh-2rem)] min-h-[500px] flex-col shadow-xl overflow-hidden bg-gradient-to-br from-red-700/85 via-emerald-800/75 to-amber-400/40 rounded-xl text-white backdrop-blur-sm"
           >
 
             <header className="p-5">

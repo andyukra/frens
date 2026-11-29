@@ -2,9 +2,9 @@
 
 import Link from "next/link";
 //@ts-ignore
-import { Nunito } from "next/font/google";
 import { Delete } from "@/app/actions/serverActions";
 import { toast } from "react-toastify";
+import localFont from 'next/font/local';
 //HOOKS
 import { useSession } from "next-auth/react";
 import { useState } from "react";
@@ -25,9 +25,23 @@ import SocialActions from "@/components/SocialActions";
 //TYPES IMPORT
 import type { Publication } from "@/lib/types/publication";
 //GLOBAL VARS
-const nunito = Nunito({ subsets: ["latin"], weight: ["900", "800"] });
+const mirageFont = localFont({
+  src: [
+    {
+      path: "../app/fonts/MirageBlack.woff2",
+      weight: "600",
+      style: "bold",
+    },
+    {
+      path: "../app/fonts/MirageRegular.woff2",
+      weight: "300",
+      style: "normal",
+    },
+  ],
+  display: "swap",
+});
 const vip = "vipPub";
-const normal = "overflow-hidden bg-[white] backdrop-blur-sm";
+const normal = "overflow-hidden bg-gradient-to-br from-red-700/85 via-emerald-800/75 to-amber-400/40 rounded-xl text-white backdrop-blur-sm";
 //TYPES
 type Props = { info: Publication };
 //MAIN FC
@@ -75,7 +89,7 @@ export default function Pub({ info }: Props) {
   function detectImg(txt: string) {
     if (!/^https.+(png|jpg|jpeg|avif|webm|bmp|gif)$/i.test(txt)) {
       return (
-        <p className="mt-2 rounded-lg font-bold text-[#222]">
+        <p className="mt-2 rounded-lg font-normal text-xl text-[var(--secondaryTextLight)]">
           {txt}
         </p>
       );
@@ -97,7 +111,7 @@ export default function Pub({ info }: Props) {
     <article
       //@ts-ignore
       style={{ cornerShape: "squircle", borderRadius: "1rem" }}
-      className={`mb-3 inline-block w-full ${info.vip ? vip : normal} shadow-lg`}
+      className={`mb-3 inline-block w-full ${info.vip ? vip : normal} shadow-lg ring-2 ring-white`}
     >
       {/* CARD HEADER */}
       <div className="flex items-center justify-between py-2 pl-2 pr-4">
@@ -142,7 +156,7 @@ export default function Pub({ info }: Props) {
           )}
           <FaEllipsis
             onClick={() => setOpts(!opts)}
-            color={info.vip ? "white" : "black"}
+            color={info.vip ? "white" : "white"}
             size={25}
             className="cursor-pointer"
           />
@@ -155,7 +169,7 @@ export default function Pub({ info }: Props) {
           <h2
             //@ts-ignore
             style={{ cornerShape: "squircle", borderRadius: "0.5rem" }}
-            className={`${nunito.className} font-[900] ${info.vip ? "text-white" : "text-[var(--primaryTextLight)]"} text-xl`}
+            className={`${mirageFont.className} font-bold ${info.vip ? "text-white" : "text-[var(--primaryTextLight)]"} text-xl`}
           >
             {info.title}
           </h2>

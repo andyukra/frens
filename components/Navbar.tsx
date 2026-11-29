@@ -1,6 +1,6 @@
 "use client";
 
-import { Lobster } from "next/font/google";
+import localFont from "next/font/local";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { signIn, useSession, signOut } from "next-auth/react";
@@ -9,7 +9,16 @@ import { FaUser } from "react-icons/fa6";
 import Searcher from "@/components/Searcher";
 import UserOpts from "@/components/UserOpts";
 
-const lobster = Lobster({ subsets: ["latin"], weight: ["400"] });
+const JollykinsFont = localFont({
+  src: [
+    {
+      path: "../app/fonts/Jollykins.woff2",
+      weight: "600",
+      style: "bold",
+    },
+  ],
+  display: "swap",
+});
 
 export default function Navbar() {
   const { data: session, status } = useSession();
@@ -35,8 +44,8 @@ export default function Navbar() {
     <nav
       className="h-[64px] z-[100] flex items-center lg:px-20 px-4 justify-between gradient shadow-lg"
     >     
-      <Link href="/home?page=1" className={`${lobster.className} flex items-center gap-4`}>
-        <h1 className="text-2xl font-bold text-white">frens</h1>
+      <Link href="/home?page=1" className={`${JollykinsFont.className} flex items-center gap-4`}>
+        <h1 className="text-md md:text-xl font-bold text-white">frens</h1>
       </Link>
       {pathname === "/home" && <Searcher />}
       {status === 'authenticated' ? (

@@ -9,16 +9,16 @@ import { ToastContainer, Bounce } from "react-toastify";
 import TanstackProvider from "./TanstackProvider";
 import CommentsSlider from "@/components/CommentsSlider";
 
-const quicksand = localFont({
+const mirageFont = localFont({
   src: [
     {
-      path: "./fonts/Quicksand_Light.woff2",
-      weight: "300",
-      style: "normal",
+      path: "./fonts/MirageBold.woff2",
+      weight: "600",
+      style: "bold",
     },
     {
-      path: "./fonts/Quicksand_Bold.woff2",
-      weight: "600",
+      path: "./fonts/MirageRegular.woff2",
+      weight: "300",
       style: "normal",
     },
   ],
@@ -32,7 +32,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body style={quicksand.style}>
+      <body style={mirageFont.style}>
         <OneSignalInit />
         <Provider>
           <TanstackProvider>

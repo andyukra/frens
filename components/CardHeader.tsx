@@ -12,7 +12,7 @@ export default function CardHeader({pub, pubDate}: Props) {
           className="rounded-full shadow w-10 h-10"
         />
         <div>
-          <h2 className={`text-lg font-bold ${pub.vip ? 'text-white' : 'text-[#222]'}`}>{pub.author}</h2>
+          <h2 className={`text-lg font-bold ${pub.vip ? 'text-white' : 'text-[var(--primaryTextLight)]'}`}>{pub.author}</h2>
           {pubDate}
         </div>
       </div>
