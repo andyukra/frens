@@ -7,6 +7,7 @@ import OneSignalInit from "@/components/OneSignalInit";
 import ImageViewer from "@/components/ImageViewer";
 import { ToastContainer, Bounce } from "react-toastify";
 import TanstackProvider from "./TanstackProvider";
+import CommentsSlider from "@/components/CommentsSlider";
 
 const quicksand = Quicksand({ subsets: ["latin"], weight: ["300", "600"] });
 
@@ -35,6 +36,7 @@ export default function RootLayout({ children }) {
               transition={Bounce}
             />
             <ImageViewer />
+            <CommentsSlider />
             {children}
           </TanstackProvider>
         </Provider>

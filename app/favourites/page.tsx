@@ -16,7 +16,7 @@ export default async function Favourites() {
       {favourites.length === 0 ? (
         <h1>No tienes favoritos</h1>
       ) : (
-        <div className="grid lg:grid-cols-4 grid-cols-1 gap-4">
+        <div className="lg:columns-4 md:columns-2 mt-2 break-inside-avoid w-full">
             {favourites.map((elem, i) => <Pub info={elem} key={i} />)}
         </div>
       )}
