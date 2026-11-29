@@ -1,6 +1,6 @@
 import "./globals.css";
 import Provider from "./Provider";
-import { Quicksand } from "next/font/google";
+import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/next";
 //COMPONENTS
 import OneSignalInit from "@/components/OneSignalInit";
@@ -9,7 +9,21 @@ import { ToastContainer, Bounce } from "react-toastify";
 import TanstackProvider from "./TanstackProvider";
 import CommentsSlider from "@/components/CommentsSlider";
 
-const quicksand = Quicksand({ subsets: ["latin"], weight: ["300", "600"] });
+const quicksand = localFont({
+  src: [
+    {
+      path: "./fonts/Quicksand_Light.woff2",
+      weight: "300",
+      style: "normal",
+    },
+    {
+      path: "./fonts/Quicksand_Bold.woff2",
+      weight: "600",
+      style: "normal",
+    },
+  ],
+  display: "swap",
+});
 
 export const metadata = {
   title: "Frens",
